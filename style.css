@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Убираем выделение текста и подсветку касаний на мобильных */
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Предотвращаем скролл страницы */
+    background-color: #ffffff;
+    font-family: sans-serif;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none; /* Важно для работы рисования на сенсорных экранах */
+}
+
+.controls {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 15px;
+    z-index: 10;
+}
+
+.btn {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid #000;
+    border-radius: 4px;
+    color: #000;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: opacity 0.2s, background-color 0.2s;
+}
+
+.btn svg {
+    width: 32px;
+    height: 32px;
+}
+
+.btn:active {
+    background-color: #f0f0f0;
+}
+
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    border-color: #ccc;
+    color: #ccc;
+    box-shadow: none;
+}
+
+.btn-danger {
+    border-color: #e53935;
+    color: #e53935;
+}
+
+.btn-danger:active {
+    background-color: #ffebee;
+}
